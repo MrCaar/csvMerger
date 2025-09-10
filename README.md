@@ -110,5 +110,3 @@ Uygulama `logging` ile bilgi ve uyarıları konsola yazar. Hata durumunda ayrın
 
 Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
 
----
-Sorularınız veya önerileriniz için katkı vermekten çekinmeyin. İyi birleştirmeler!
