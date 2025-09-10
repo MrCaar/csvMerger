@@ -2,7 +2,7 @@
     "columns_to_compare": ["profile_name", "comment"],
     "input_folder": "input",
     "output_folder": "output",
-    "output_filename": "AntalyaAirport.csv",
+    "output_filename": "yourOutputFileName.csv",
     "encoding": "utf-8",
     "separator": ",",
     "file_extension": ".csv"
