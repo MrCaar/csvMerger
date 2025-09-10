@@ -1,0 +1,9 @@
+{
+    "columns_to_compare": ["profile_name", "comment"],
+    "input_folder": "input",
+    "output_folder": "output",
+    "output_filename": "AntalyaAirport.csv",
+    "encoding": "utf-8",
+    "separator": ",",
+    "file_extension": ".csv"
+}
